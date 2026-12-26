@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crochet World — Handmade with Love</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B6%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">🧶</span>
+        <span class="brand-name" data-i18n="brandName">Crochet World</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top" data-i18n="navHome">Home</a>
+        <a href="#products" data-i18n="navProducts">Products</a>
+        <a href="#about" data-i18n="navAbout">Our Story</a>
+      </nav>
+
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="bn">বাংলা</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Slideshow -->
+    <section class="hero" aria-label="Featured crochet creations">
+      <div class="hero-slides" id="heroSlides"></div>
+
+      <button type="button" class="hero-arrow hero-prev" id="heroPrev" aria-label="Previous slide">
+        &#10094;
+      </button>
+      <button type="button" class="hero-arrow hero-next" id="heroNext" aria-label="Next slide">
+        &#10095;
+      </button>
+
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide navigation"></div>
+    </section>
+
+    <!-- Warm Story / Value Strip -->
+    <section class="about-strip" id="about">
+      <div class="container about-inner">
+        <p class="eyebrow" data-i18n="aboutEyebrow">Made by Hand, Made at Home</p>
+        <h2 data-i18n="aboutTitle">Crafted with warmth by Mom</h2>
+        <p class="about-text" data-i18n="aboutText">
+          Every stitch at Crochet World is carefully crocheted by hand using soft, cozy yarn.
+          Each piece carries the patience, love, and comfort of a homemade creation—ready to brighten
+          your home or become a thoughtful gift.
+        </p>
+
+        <div class="features-row">
+          <div class="feature-item">
+            <span class="feature-icon" aria-hidden="true">🤍</span>
+            <span data-i18n="feat1">100% Handmade</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon" aria-hidden="true">✨</span>
+            <span data-i18n="feat2">Soft Quality Yarn</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon" aria-hidden="true">🎨</span>
+            <span data-i18n="featCustom">Custom Color, Size & Design</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon" aria-hidden="true">💬</span>
+            <span data-i18n="feat3">Order via WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="productsEyebrow">Collection</p>
+          <h2 data-i18n="productsTitle">Our Handmade Products</h2>
+          <p class="section-subtitle" data-i18n="productsSubtitle">
+            Tap "Buy Now" on any item to send us the product ID directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="category-filters" id="categoryFilters" role="tablist" aria-label="Product categories"></div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">
+        &times;
+      </button>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="product-id-badge" id="modalId"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <a
+          id="modalBuyBtn"
+          class="btn btn-primary btn-whatsapp"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span data-i18n="buyNow">Buy Now</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Footer (No contact details as requested) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span aria-hidden="true">🧶</span>
+        <span data-i18n="brandName">Crochet World</span>
+      </p>
+      <p class="footer-copy" data-i18n="footerCopy">
+        © 2026 Crochet World. Handmade with love.
+      </p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
